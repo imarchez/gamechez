@@ -33,4 +33,3 @@ Gamechez, Discord sunucularını yönetmeyi kolaylaştıran ve sunucuyu aktif tu
 - Destek: https://discord.gg/gamechez
 - Gizlilik politikası: https://www.gamechez.com/privacy-policy
 
-> Bu depo yalnız tanıtım içindir; botun kaynak kodu burada yayınlanmaz.
